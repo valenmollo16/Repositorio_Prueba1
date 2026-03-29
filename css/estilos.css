@@ -208,3 +208,92 @@ footer {
     background-color: #2E9145;
     color: white;
 }
+
+
+
+
+
+
+
+
+
+.login {
+    display: flex;
+    justify-content: center;
+    padding: 60px 20px;
+    background-color: #e8f5e9;
+}
+
+.login-caja {
+    width: 100%;
+    max-width: 400px;
+    background-color: #ffffff;
+    border-radius: 25px;
+    padding: 40px 30px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
+.login-caja h2 {
+    margin-bottom: 30px;
+    font-size: 28px;
+    color: #2E9145;
+}
+
+.login-caja label {
+    display: block;
+    text-align: left;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #333333;
+}
+
+.login-caja input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+.login-caja button {
+    background-color: #2E9145;
+    color: white;
+    font-weight: bold;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.login-caja button:hover {
+    background-color: #256d38;
+}
+
+
+.login-marco {
+    width: 90%;
+    max-width: 1000px; 
+    margin: 0 auto; 
+    padding: 40px;
+    background-color: #c8e6c9;
+    border: 3px solid #2E9145; 
+    border-radius: 20px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center; 
+}
+
+.login-caja {
+    width: 100%;
+    max-width: 400px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 30px 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    text-align: center;
+}
