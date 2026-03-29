@@ -297,3 +297,246 @@ footer {
     box-shadow: 0 8px 20px rgba(0,0,0,0.15);
     text-align: center;
 }
+
+
+
+.productos {
+    padding: 40px 20px;
+    background-color: #e8f5e9;
+    display: flex;
+    justify-content: center;
+}
+
+.grid-productos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1200px;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.producto {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 20px;
+    width: 30%;
+    min-width: 250px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.producto img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin: 10px 0;
+}
+
+.producto input[type="number"] {
+    width: 60px;
+    padding: 5px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+
+
+
+.productos {
+    padding: 40px 20px;
+    background-color: #e8f5e9;
+    display: flex;
+    justify-content: center;
+}
+
+.grid-productos {
+    display: flex;
+    flex-wrap: wrap; 
+    gap: 30px;     
+    max-width: 1200px;
+    width: 100%;
+    justify-content: space-between; 
+}
+
+.producto {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 20px;
+    width: calc(33.333% - 20px);
+    box-sizing: border-box;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.producto:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.producto img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin: 10px 0;
+}
+
+.producto input[type="number"] {
+    width: 60px;
+    padding: 5px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+.producto p {
+    margin: 5px 0;
+}
+
+.producto label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    display: block;
+}
+
+
+@media (max-width: 900px) {
+    .producto {
+        width: calc(50% - 20px); 
+    }
+}
+
+@media (max-width: 600px) {
+    .producto {
+        width: 100%; 
+    }
+}
+
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 10px;
+    }
+
+    .logo {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .texto h1 {
+        font-size: 30px;
+    }
+
+    .slogan {
+        font-size: 14px;
+    }
+
+    nav {
+        width: 100%;
+        justify-content: space-around;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 900px) {
+    .banner img {
+        height: 150px;
+    }
+
+    .textobanner {
+        font-size: 40px;
+        padding: 10px 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .banner img {
+        height: 120px;
+    }
+
+    .textobanner {
+        font-size: 28px;
+        padding: 5px 0;
+    }
+}
+
+@media (max-width: 900px) {
+    .contenedor-grande {
+        flex-direction: column;
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .foto, .datos {
+        width: 100%;
+    }
+
+    .foto img {
+        width: 100px;
+    }
+}
+
+@media (max-width: 900px) {
+    .info-extra {
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .info-extra img {
+        max-width: 80%;
+    }
+
+    .info-extra h3 {
+        font-size: 24px;
+    }
+
+    .info-extra p {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 900px) {
+    .login-marco {
+        padding: 20px;
+    }
+
+    .login-caja {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    .login-caja {
+        padding: 15px;
+    }
+
+    .login-caja h2 {
+        font-size: 22px;
+    }
+
+    .login-caja input {
+        font-size: 14px;
+    }
+
+    .login-caja button {
+        font-size: 14px;
+        padding: 10px 15px;
+    }
+}
